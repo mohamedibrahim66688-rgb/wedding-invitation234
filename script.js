@@ -2,13 +2,64 @@ const targetDate = new Date("2027-12-17T00:00:00");
 
 const entrance = document.getElementById("entrance");
 const enterButton = document.getElementById("enterButton");
+const shareButton = document.getElementById("shareButton");
+const petals = document.getElementById("petals");
+const confetti = document.getElementById("confetti");
 
 enterButton.addEventListener("click", () => {
   entrance.classList.add("is-opening");
   enterButton.disabled = true;
+  createConfetti();
   window.setTimeout(() => {
     entrance.classList.add("is-hidden");
   }, 1350);
+});
+
+for (let i = 0; i < 18; i += 1) {
+  const petal = document.createElement("span");
+  petal.style.setProperty("--x", `${Math.random() * 100}vw`);
+  petal.style.setProperty("--delay", `${Math.random() * -18}s`);
+  petal.style.setProperty("--duration", `${10 + Math.random() * 8}s`);
+  petal.style.setProperty("--size", `${7 + Math.random() * 8}px`);
+  petals.appendChild(petal);
+}
+
+function createConfetti() {
+  const colors = ["#c69a62", "#8a4f3a", "#d8bf91", "#9ba78d", "#fffaf2"];
+  for (let i = 0; i < 42; i += 1) {
+    const piece = document.createElement("span");
+    piece.style.setProperty("--left", `${20 + Math.random() * 60}%`);
+    piece.style.setProperty("--drift", `${-120 + Math.random() * 240}px`);
+    piece.style.setProperty("--delay", `${Math.random() * 0.35}s`);
+    piece.style.setProperty("--duration", `${1.8 + Math.random() * 1.4}s`);
+    piece.style.setProperty("--color", colors[i % colors.length]);
+    confetti.appendChild(piece);
+  }
+  window.setTimeout(() => confetti.replaceChildren(), 3500);
+}
+
+shareButton.addEventListener("click", async () => {
+  const shareData = {
+    title: "دعوة زفاف عبدالرحمن وندى",
+    text: "يسعدنا دعوتكم لحضور حفل زفافنا في 17 ديسمبر 2027",
+    url: window.location.href,
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+    } else {
+      await navigator.clipboard.writeText(window.location.href);
+      shareButton.lastChild.textContent = " تم نسخ الرابط";
+      window.setTimeout(() => {
+        shareButton.lastChild.textContent = " مشاركة الدعوة";
+      }, 1800);
+    }
+  } catch (error) {
+    if (error.name !== "AbortError") {
+      shareButton.lastChild.textContent = " مشاركة الدعوة";
+    }
+  }
 });
 
 const elements = {
