@@ -386,33 +386,6 @@ button { font: inherit; }
 .art-caption span { font-family:"Times New Roman",serif;font-size:44px; }
 .art-caption p { margin:0;color:var(--gold-light);font-size:10px;line-height:1.6; }
 
-.details {
-  min-height:620px;
-  padding:100px max(24px,calc((100vw - 1120px)/2));
-  background:var(--forest);
-  color:var(--paper);
-}
-.details-heading { text-align:center;margin-bottom:44px; }
-.details-heading p { margin:0 0 8px;color:var(--gold-light);letter-spacing:5px;font-size:10px; }
-.details-heading h2 { margin:0;font-family:"Times New Roman","Noto Naskh Arabic",serif;font-size:clamp(44px,5vw,64px);font-weight:400; }
-.detail-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:14px; }
-.detail-grid article {
-  position:relative;
-  min-height:260px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  border:1px solid rgba(222,201,154,.22);
-  background:rgba(255,255,255,.025);
-  text-align:center;
-}
-.detail-grid article.detail-featured { background:rgba(222,201,154,.07);transform:translateY(-12px); }
-.detail-number { position:absolute;top:18px;right:20px;color:rgba(222,201,154,.55);font-family:"Times New Roman",serif;font-size:11px; }
-.detail-icon { width:58px;height:58px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold-light);font-size:22px; }
-.detail-grid article p { margin:18px 0 8px;color:var(--gold-light);font-size:11px; }
-.detail-grid article h3 { max-width:220px;margin:0;font-family:"Times New Roman","Noto Naskh Arabic",serif;font-size:21px;font-weight:400;line-height:1.6; }
-
 .finale {
   min-height:420px;
   display:flex;
@@ -473,10 +446,6 @@ footer small { letter-spacing:3px;font-size:9px; }
   .welcome-art { min-height:520px; }
   .art-frame { right:10%;top:45px;height:410px;width:80%; }
   .art-caption { left:4%;bottom:18px;width:120px;height:120px; }
-  .details { padding:76px 18px; }
-  .detail-grid { grid-template-columns:1fr; }
-  .detail-grid article.detail-featured { transform:none; }
-  .detail-grid article { min-height:220px; }
   .finale { padding:70px 20px; }
 }
 
