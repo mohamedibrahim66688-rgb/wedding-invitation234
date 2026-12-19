@@ -62,6 +62,22 @@ shareButton.addEventListener("click", async () => {
   }
 });
 
+const rsvpForm = document.getElementById("rsvpForm");
+const rsvpMessage = document.getElementById("rsvpMessage");
+
+rsvpForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const formData = new FormData(rsvpForm);
+  const name = formData.get("name").trim();
+  const attendance = formData.get("attendance");
+
+  rsvpMessage.textContent = attendance === "حضور"
+    ? `سعداء بتشريفك يا ${name}، ننتظر حضورك بفارغ الصبر.`
+    : `نعتذر لعدم تمكنك من الحضور يا ${name}، وتشرفت دعوتنا بك.`;
+
+  rsvpForm.reset();
+});
+
 const elements = {
   days: document.getElementById("days"),
   hours: document.getElementById("hours"),
