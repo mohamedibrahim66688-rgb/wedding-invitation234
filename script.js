@@ -1,5 +1,16 @@
 const targetDate = new Date("2027-12-17T00:00:00");
 
+const entrance = document.getElementById("entrance");
+const enterButton = document.getElementById("enterButton");
+
+enterButton.addEventListener("click", () => {
+  entrance.classList.add("is-opening");
+  enterButton.disabled = true;
+  window.setTimeout(() => {
+    entrance.classList.add("is-hidden");
+  }, 1350);
+});
+
 const elements = {
   days: document.getElementById("days"),
   hours: document.getElementById("hours"),
