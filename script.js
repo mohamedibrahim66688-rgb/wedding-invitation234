@@ -74,6 +74,10 @@ function pad(value) {
   return String(value).padStart(2, "0");
 }
 
+function padDays(value) {
+  return String(value).padStart(3, "0");
+}
+
 function updateCountdown() {
   const remaining = targetDate.getTime() - Date.now();
 
@@ -92,7 +96,7 @@ function updateCountdown() {
   const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = totalSeconds % 60;
 
-  elements.days.textContent = pad(days);
+  elements.days.textContent = padDays(days);
   elements.hours.textContent = pad(hours);
   elements.minutes.textContent = pad(minutes);
   elements.seconds.textContent = pad(seconds);
