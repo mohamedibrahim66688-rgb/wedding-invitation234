@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#6f3f32" />
+    <meta name="theme-color" content="#7b4a32" />
     <title>دعوة زفاف | عبدالرحمن وندى</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='52'%3E%E2%99%A5%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./styles.css" />
@@ -13,7 +13,7 @@
     <div class="confetti" id="confetti" aria-hidden="true"></div>
 
     <section class="entrance" id="entrance" aria-label="شاشة الدخول">
-      <div class="entrance-stars" aria-hidden="true"></div>
+      <div class="entrance-pattern" aria-hidden="true"></div>
       <div class="door-frame">
         <div class="door door-right" aria-hidden="true">
           <span class="door-panel panel-top"></span>
@@ -28,7 +28,7 @@
         <div class="entrance-content">
           <p class="entrance-kicker">دعوة زفاف</p>
           <h1><span>عبدالرحمن</span><b>♥</b><span>ندى</span></h1>
-          <p class="entrance-date">17 ديسمبر 2027</p>
+          <p>17 ديسمبر 2027</p>
           <button class="enter-button" id="enterButton" type="button">
             <span>افتحوا الباب للدخول</span>
             <b aria-hidden="true">♥</b>
@@ -37,154 +37,71 @@
       </div>
     </section>
 
-    <nav class="floating-nav" aria-label="أقسام الدعوة">
-      <a href="#invitation" aria-label="الصفحة الرئيسية">01</a>
-      <a href="#story" aria-label="قصتنا">02</a>
-      <a href="#details" aria-label="تفاصيل الحفل">03</a>
-      <a href="#rsvp" aria-label="تأكيد الحضور">04</a>
-    </nav>
+    <main class="invitation">
+      <div class="floral floral-top" aria-hidden="true">
+        <span class="flower flower-one"></span>
+        <span class="flower flower-two"></span>
+        <span class="leaf leaf-one"></span>
+        <span class="leaf leaf-two"></span>
+      </div>
 
-    <main>
-      <section class="hero" id="invitation">
-        <div class="hero-leaf hero-leaf-right" aria-hidden="true"></div>
-        <div class="hero-leaf hero-leaf-left" aria-hidden="true"></div>
-        <div class="hero-card">
-          <p class="eyebrow">معًا إلى الأبد</p>
-          <div class="names" aria-label="عبدالرحمن وندى">
-            <span>عبدالرحمن</span>
-            <span class="heart" aria-hidden="true">♥</span>
-            <span>ندى</span>
-          </div>
-          <div class="ornament" aria-hidden="true"><span></span><b>❦</b><span></span></div>
-          <p class="invite-text">يتشرفان بدعوةكم لحضور حفل زفافهما</p>
+      <section class="card" aria-label="دعوة زفاف">
+        <p class="eyebrow">معًا إلى الأبد</p>
 
-          <time class="date" datetime="2027-12-17">
-            <span class="date-day">17</span>
-            <span class="date-divider"></span>
-            <span>ديسمبر</span>
-            <span class="date-divider"></span>
-            <span>2027</span>
-          </time>
-
-          <p class="countdown-label">العدّ التنازلي ليومنا الجميل</p>
-          <div class="countdown" id="countdown" role="timer" aria-live="polite">
-            <div class="time-box"><strong id="days">00</strong><span>يوم</span></div>
-            <div class="time-box"><strong id="hours">00</strong><span>ساعة</span></div>
-            <div class="time-box"><strong id="minutes">00</strong><span>دقيقة</span></div>
-            <div class="time-box"><strong id="seconds">00</strong><span>ثانية</span></div>
-          </div>
-
-          <p class="blessing">نسأل الله أن يديم علينا الفرح والمحبة</p>
-          <button class="share-button" id="shareButton" type="button">
-            <span aria-hidden="true">♡</span>
-            مشاركة الدعوة
-          </button>
+        <div class="names" aria-label="عبدالرحمن وندى">
+          <span>عبدالرحمن</span>
+          <span class="heart" aria-hidden="true">♥</span>
+          <span>ندى</span>
         </div>
-      </section>
 
-      <section class="story section-shell" id="story">
-        <div class="section-heading">
-          <p>فصلنا الجميل</p>
-          <h2>حكايتنا بدأت بالقلب</h2>
+        <div class="ornament" aria-hidden="true">
+          <span></span><b>❦</b><span></span>
         </div>
-        <div class="story-grid">
-          <article class="quote-card">
-            <span class="quote-mark" aria-hidden="true">“</span>
-            <p>ومن حبّنا جعلنا لنفسيكما صحبةً ودُفءًا، وكتب الله لنا بداية جديدة نود مشاركتكم فرحتها.</p>
-            <div class="mini-ornament" aria-hidden="true">❦</div>
-          </article>
-          <div class="memory-collage" aria-label="لحظاتنا الجميلة">
-            <div class="memory memory-main"><span>لحظاتنا</span></div>
-            <div class="memory memory-small memory-one"></div>
-            <div class="memory memory-small memory-two"></div>
-            <span class="collage-heart" aria-hidden="true">♥</span>
+
+        <p class="invite-text">يتشرفان بدعوةكم لحضور حفل زفافهما</p>
+
+        <time class="date" datetime="2027-12-17">
+          <span class="date-day">17</span>
+          <span class="date-divider"></span>
+          <span class="date-month">ديسمبر</span>
+          <span class="date-divider"></span>
+          <span class="date-year">2027</span>
+        </time>
+
+        <p class="countdown-label">العدّ التنازلي ليومنا الجميل</p>
+        <div class="countdown" id="countdown" role="timer" aria-live="polite">
+          <div class="time-box">
+            <strong id="days">00</strong>
+            <span>يوم</span>
+          </div>
+          <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>ساعة</span>
+          </div>
+          <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>دقيقة</span>
+          </div>
+          <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>ثانية</span>
           </div>
         </div>
+
+        <p class="blessing">نسأل الله أن يديم علينا الفرح والمحبة</p>
+        <button class="share-button" id="shareButton" type="button">
+          <span aria-hidden="true">♡</span>
+          مشاركة الدعوة
+        </button>
       </section>
 
-      <section class="details section-shell" id="details">
-        <div class="section-heading light">
-          <p>انتظرونا</p>
-          <h2>تفاصيل الحفل</h2>
-        </div>
-        <div class="detail-grid">
-          <article class="detail-card">
-            <span class="detail-icon" aria-hidden="true">◷</span>
-            <p>التوقيت</p>
-            <h3>الساعة التاسعة مساءً</h3>
-          </article>
-          <article class="detail-card featured">
-            <span class="detail-icon" aria-hidden="true">⌂</span>
-            <p>المكان</p>
-            <h3>قاعة الاحتفالات الكبرى</h3>
-          </article>
-          <article class="detail-card">
-            <span class="detail-icon" aria-hidden="true">⌖</span>
-            <p>الموقع</p>
-            <h3>الرياض، المملكة العربية السعودية</h3>
-          </article>
-        </div>
-
-        <div class="timeline" aria-label="برنامج الحفل">
-          <div class="timeline-line" aria-hidden="true"></div>
-          <article>
-            <time>8:30 م</time>
-            <h3>استقبال الضيوف</h3>
-          </article>
-          <article>
-            <time>9:00 م</time>
-            <h3>لحظة الزفاف</h3>
-          </article>
-          <article>
-            <time>10:00 م</time>
-            <h3>العشاء والاحتفال</h3>
-          </article>
-        </div>
-      </section>
-
-      <section class="rsvp section-shell" id="rsvp">
-        <div class="rsvp-card">
-          <div class="section-heading">
-            <p>تشرفوا بنا</p>
-            <h2>تأكيد الحضور</h2>
-          </div>
-          <form id="rsvpForm">
-            <label>
-              الاسم الكريم
-              <input type="text" name="name" placeholder="اكتب اسمك هنا" required />
-            </label>
-            <fieldset>
-              <legend>هل تشرفنا بحضورك؟</legend>
-              <label class="radio-option">
-                <input type="radio" name="attendance" value="حضور" checked />
-                <span>بكل سرور</span>
-              </label>
-              <label class="radio-option">
-                <input type="radio" name="attendance" value="اعتذار" />
-                <span>اعتذر بصدق</span>
-              </label>
-            </fieldset>
-            <label>
-              عدد المرافقين
-              <select name="guests">
-                <option value="1">شخص واحد</option>
-                <option value="2">شخصان</option>
-                <option value="3">ثلاثة أشخاص</option>
-                <option value="4">أربعة أشخاص</option>
-              </select>
-            </label>
-            <button type="submit">تأكيد الحضور <span aria-hidden="true">←</span></button>
-          </form>
-          <p class="rsvp-message" id="rsvpMessage" role="status" aria-live="polite"></p>
-        </div>
-      </section>
+      <div class="floral floral-bottom" aria-hidden="true">
+        <span class="flower flower-one"></span>
+        <span class="flower flower-two"></span>
+        <span class="leaf leaf-one"></span>
+        <span class="leaf leaf-two"></span>
+      </div>
     </main>
-
-    <footer>
-      <p>عبدالرحمن <span>♥</span> ندى</p>
-      <small>17 ديسمبر 2027</small>
-    </footer>
-
     <script src="./script.js"></script>
   </body>
 </html>
